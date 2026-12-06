@@ -1,0 +1,31 @@
+Use the space to below to trace the code OR use this google doc:
+
+Handout submission link: 
+
+list1
+------------------
+Index: | 0 | 1 | 2 | 3 | 4 | 
+Value: | 5 | 2 | 4 | 5 | 0 | 
+
+
+list2
+------------------
+Index: | 0 | 1 | 2 | 3 | 4 | 
+Value: | 3 | 5 | 6 | 9 | 12 | 
+
+
+For Loop Trace Table
+
+i | array1Item | array2Item | sum
+----------------------------------
+0       5           3           8
+1       2           5           7
+2       4           6           10
+3       5           9           14
+4       0           12          12
+
+
+summedList
+------------------
+Index: | 0 | 1 | 2 | 3 | 4 | 
+Value: | 8 | 7 | 10 | 14 | 12 |
