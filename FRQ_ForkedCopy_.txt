@@ -1,0 +1,48 @@
+public class SocialTags
+{
+    /** Allowed tags for categorizing content. */
+    private String[] allowedTags;
+
+    /** Constructs a SocialTags object with the given allowed tags. */
+    public SocialTags(String[] allowedTags)
+    {
+        /* implementation not shown */
+    }
+
+    /** 
+     * Returns true if tag exactly matches any allowed tags;
+     * otherwise, returns false.
+     * Precondition: allowedTags is not null and contains 
+     * non-null elements
+     */
+    private boolean isAllowedTag(String tag)
+    {
+        // to be implemented in part (a)
+
+    }
+
+    /** 
+     * Returns the number of tags in userTags not found in 
+     * allowedTags.
+     * Precondition: allowedTags and userTags are not null and
+     * contain non-null elements
+     */
+    private int countDisallowedTags(String[] userTags)
+    {
+        // to be implemented in part (b)
+
+    }
+
+    /** 
+     * Returns an array containing only the tags from userTags 
+     * not found in allowedTags. The returned array must be 
+     * exactly sized.
+     * Precondition: allowedTags and userTags are not null and
+     * contain non-null elements
+     */
+    public String[] getDisallowedTags(String[] userTags)
+    {
+        // to be implemented in part (c)
+
+    }
+}

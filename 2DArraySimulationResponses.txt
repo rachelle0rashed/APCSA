@@ -1,0 +1,33 @@
+1. Write out a simple explanation, as if to a friend, about the difference between row-major and column-major traversals.
+
+Row-major traversal means left to right across first row, then move down to the next row and repeat.
+Column-major traversal means you can read top to bottom down the first column, then move to the next column on the right.
+
+2. Regardless of the variable names, which of the array's two indexes in the print statement (left or right) is the row number and which is the column number? How does this change when you switch between row-major and column-major traversals? 
+
+left index = row
+right index = column 
+never changes
+what does change between row major and column-major traversal is which index you loop over first, not what the indexes mean
+
+
+3. What in the code changes when you switch between row-major and column-major traversals?
+
+Only the loop over changes
+array access(array[row][col] stay same
+
+
+4. Remember that a 2D array is an array of 1D arrays. Is a single row or column or either one of those 1D arrays? How do you know?
+
+A single row is 1D array because a 2D array is a array of rows, and each row is elements pulled from many different rows.
+
+
+5. What is a real-life scenario where a **row-major** traversal across a 2D array would make the most sense (must be different than examples in this lesson's video). Explain why.
+
+Seating chart for a movie theather where you're assigning seats row by row You'd want to fill of check seats across an entire row befove moving down to the next one.
+
+
+
+6. What is a real-life scenario where a **column-major** traversal across a 2D array would make the most sense (must be different than examples in this lesson's video). Explain why.
+
+Checking one rest score for every student before moving to exam 2

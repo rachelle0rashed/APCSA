@@ -1,0 +1,23 @@
+Develop an algorithm in written language to find two things: 
+- Each participant's average amount of sleep per night
+- Whether the participant gets the recommended amount of sleep
+
+1. Set the recommended sleep range
+    -adults get between 7-9 hours of sleep each night
+2. For each participant in the data set:
+    - Start a total sleep counter at 0. 
+    - Start a day counter at 0.
+
+3. Go through each day of data for that participant
+    - if there is a recorded number of minutes slept, add it to the total sleep counter 
+    - increase the day counter by 1
+    - if there is no data for that day, skip it.
+4. Calculate the participant's average sleep
+    - divide the total minutes slept by the number of days to get the average in minutes. 
+    - convert the average from the minutes to hours by dividing by 60
+5. See if the participant meets the recommended sleep.
+    -if the average hours of sleep is between 7 and 9 the participant meets the recommendation
+    - if less than 7 of more than 9 the participant doesn't not meets the recommendation
+6. Record 
+    - note each participant's name, average hours of sleep per night and if they meet the recommendation
+7. Repeat

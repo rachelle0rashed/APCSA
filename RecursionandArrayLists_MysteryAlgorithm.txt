@@ -1,0 +1,23 @@
+0. Before tracing prediction of return:
+
+
+1. Return value: The method returns the smallest integer in the ArrayLisst<Integer> numbers
+
+
+2. What does this algorithm do? What would be a good name for this method?
+
+findMin
+
+
+3. In your own words, how does this method use recursion to accomplish its task?
+
+This method uses recursion by breaking the list into smaller parts. It calls itself to find the ssmallest value in the rest of the list, starting from the next index. Then it compares that result to the current number and returns the smaller value, passing the minimum back up through each recursive call.
+
+
+4. Submit your tracing:
+
+If completed digitally: 
+--Link to completed assignment:
+
+Otherwise:
+--Note describing method of submission:

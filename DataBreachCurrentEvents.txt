@@ -1,0 +1,25 @@
+1. In the AT&T breach, what personal data was accessed?
+
+Name
+address
+social security
+birthday
+phone number
+
+2. In the AT&T breach, how many users were impacted?
+
+7.5 million users
+
+3. Company name:  Yahoo
+
+Data impacted: Names, email address, phone numbers, birthdays, security - questions. 
+
+Number of users impacted:  billion globally
+
+How the breach impacted the company:  Damaged Yahoo's reputation, led to major lawsuits and fines and reduced the company's value during its sale. 
+
+
+4. In your own words, explain the risks to privacy 
+when apps collect and store users' personal data.
+
+When apps collect and store our personal data, it puts our privaacy at risk because that infomation could be hacked, leaked, or used in ways the user never agreed on. For example, tracking what we do online, sending targeted ads, or even identity theft.

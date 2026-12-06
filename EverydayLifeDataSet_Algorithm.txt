@@ -1,0 +1,53 @@
+1. What is your guiding question?
+
+   How much time do I spend on my phone each day between December 1-5?
+   
+2. Write your algorithm to solve your guiding question.
+
+    1. Look at the table of data for each day from December 1 - 5.
+    
+    
+    2. For each day, read the number of phone checks and the total minutes spent on phone.
+    
+    high check - 10 (dec 1 and dec 4)
+    low check - 4 (dec 3)
+        started high(10)
+        drops to 5
+        drops to 4
+        jumped back to 10
+        fall to 8
+        
+    
+    3. Compare the mumbers from each day to see if thet increase, decrease or remain the same.
+    lowest: 90 min
+    higest: 145
+    90 to 100 to 115 ... 145 
+    A continuous rise in total phone usage across 5 days.
+    
+    
+    4. Identify which day has the highest number of phones checks and which day has the lowest. 
+    high phone checks - Dec 1 (10)
+    high phone checks - Dec 4 (10)
+    
+    low phone checks - Dec 3 (4)
+    
+    
+    5. Do the same for total minutes and find the day with the most time spent on the phone and the day with the least.
+    Least time - dec 1 (90 mins)
+    Most time - Dec 5 (145 mins
+    
+    6. Look at the "Most Active Time of Day" column to see if the same time appears each day.
+    Every single day (dec 1 to 5) the most active time is evening around 7 pm
+    
+    7. Examine the notes to see which apps (Instagram or TikTok) you used most on each day.
+    Instagram: Dec 1,2,4
+    Tiktok: Dec 3,5
+    
+    8. Look for the overall patterns. For example, see if certain days have more usage. 
+    -phone checks go up and dowm with no clear stand
+    - total minutes increase a little over time
+    -Most active time is always around 7 pm
+    - Instagram is used more often early in the week and Tiktok appears later when usage is high
+    
+    9. Look at those patterns to answer your guiding question by describing how your phone usage changed acrossthe five days. 
+    My daily phone usage change in several ways. The number of checks went up and down each day, but the total minutes on my phone increased steadily from December 1-5. I use my phone the most around 7 pm everyday, and while I used instagram more at the beginniing of the week. I switch to TiKTok on the higher usage days at the end.

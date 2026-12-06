@@ -1,0 +1,25 @@
+A. Is there a connection between heart rate and sleep quality among the participants?
+
+Yes, the dataset can help study heart rate and sleep quality because it includes hourly rates and minutes asleep. 
+
+B. How does weather affect participants' physical activity levels?
+The dataset caoonot answer this because it does not include any weather data. 
+
+C. How does the total amount of physical activity (in minutes) vary across different days of the week?
+
+Yes, the dataset can show how physical activty changes across days because it has daliy active minutes and steps. 
+
+
+D. Do people with healthier diets tend to exercise more?
+
+No the dataset cannot answer this because it doen not include information about paticipants diets. 
+
+
+E. How does socioeconomic background impact fitness levels?
+The dataset cannot answer this because this because it does not include information about participants' diets.
+
+
+Reflection: What are the risks of trying to answer a question using a dataset 
+that is not designed for that purpose?
+
+Using a dataset for questions it wasn't designed for can lead to incorrect or misleading conclusions.

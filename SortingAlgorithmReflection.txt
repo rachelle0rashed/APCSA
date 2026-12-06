@@ -1,0 +1,21 @@
+1. How do the selection and insertion sort algorithms compare with relatively small numbers of items in the list (less than 10)?
+
+For lists with fewer than 10 items, selection sort and insertion sort perform about the same, and the difference is usally minor. Insertion sort can be slightly faster because it takes advantage of partially sorted data, while selection sort does the same amount of work regardless of order.
+
+2. As you increase the number of items in the list (e.g., from 5 to 50 to 100), how does the performance of selection and insertion sort change? What do you observe? Which appears to scale more efficiently, and why?
+
+As the number of items increases both selection sort and insertion sort become noticeably slower. Selection sort slows down at a slow and predictable rate because it always checks every remaining item, no matter how the order of the list is. Insertion sorts also slows down, but it usually performs fewer operations when the list is partially sorted, so it tends to scale a bit faster. Overall insertation sorts appears faster for larger list because it avoids unnecessary comparisons and shifts when possible
+
+
+3. Does the initial arrangement of the list affect the efficiency of the two sorting algorithms? How do you know?
+
+Yes, the initial arrangements affects the efficiency of insertion sort  but not selection sort, Selection sort always make the same number of comparisons no matter how the list starts, while insertion sort run faster when the list is already partially of fully sorted, which you can see from fewer shifts. 
+
+4. Based on your experiments, which algorithm sorted random lists more efficiently (in terms of speed or number of operations)? What evidence supports your answer?
+
+From the experiments, insertation sort sorted random list more efficiently. This is showns by fewer movements and shorter animation compared to selections sort, which still scans the entire remaining list each pass. 
+
+
+5. Is there an arrangement where the insertion algorithm is the most efficient? Why do you think that is?
+
+Insertion sort is most efficient when the list is already sorted or nearly sorted. In that case, very little shifting is needed, so it finishes quickly because most elements are already in the correct position.

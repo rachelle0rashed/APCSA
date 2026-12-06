@@ -1,0 +1,8 @@
+How do the designs of these classes (`WaterSample` and `Hospital`) apply the practice of encapsulation, successfully protecting the arrays from unintended modifications and ensuring that only valid access is allowed?
+
+Both the 'WaterSample' and 'Hospital' classes use encapsulation by keeping their arrays private and only allowing access through specfic methods. In each class, the array is declared as a private variable, which means other classes cannot directly change the values in the array. This protects the data from being modified in unsafe ways, such as using an invalid index. Instead, each classes use public methods to work with the arrays. In 'WaterSample', the methods check that the index is valid before setting or getting a pH value. In 'Hospital, the methods check that the room number is valid and that the room's status makes sense before changing it. This design keeps the arrays safe and make sure only vaild access and changes are allowed.  
+
+
+
+
+(I hope your day is going well! :O)

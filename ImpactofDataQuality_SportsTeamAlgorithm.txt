@@ -1,0 +1,17 @@
+1. Why is it important to consider the quality of data when using a data set?
+
+Its important to think abour data quality because poor of inconsistent data can lead to unfair or inaccurate decisions. If the data isn;t accurate or complete, the algorithm might pick the wrong player or overlook talented ones. Good complete, and consistent data helps make fair and corret choices. 
+
+2. What makes the data described above poor quality?
+The data is poor quality beacause it is incomplete, inconsistent, and biased which can led to unfair or unreliable decisions. 
+
+
+3. What biases does this data have based on the data collection methods? 
+Identify specific groups that are favored and specific groups that might get overlooked.
+
+The data favors players from well-funded schools and those watched by detailed scouts, while players from less-funded schools or with missing or incomplete reports might be overlooked. 
+
+4. Have you ever seen or experienced a situation where someone was evaluated unfairly
+because of missing or biased information? How would better data have changed the outcome?
+
+Yes, for example someone might get a lower grade if some of their work wasn't counted. If all the information was corrected and complete, they would have been graded fairly.
