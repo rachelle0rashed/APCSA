@@ -1,0 +1,26 @@
+1. For each method, list the variables the method has access to:
+
+   * sum method: sum(int one, int two)
+     variables accessed: one, two, PI
+
+   * difference method: difference(int one, int two)
+   variables accessed: one, two, PI
+
+   * product method: product(double a, double b)
+   variables accessed: a, b, result, PI
+    
+   * circCircumference method: circCircumference(int radius)
+   variables accessed: redius, PI
+    
+   * circArea method: circArea(int radius)
+   variables accessed: radius, area, PI
+
+2. What is the one variable all of the methods have access to? Why do all methods have access to this variable?
+
+All the methods can access PI because it is a static variable defined at the class level. Being static means it belong to the class itself, not to any speific methods or objects, so every static method in the class can be use it. 
+
+
+
+3. Both the `sum` method and the `difference` method have variables named `one` and `two`.  Are these variables the same or different? Why?
+
+They are all different variables named one and two. Each though they have the same names, each method has its own local copies of one and two. Local variables are only visible inside the method they are declared in.

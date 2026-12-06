@@ -1,0 +1,84 @@
+1. Problem: we need to figure out a way to develop a program that keeps track of the books and members of multiple public library branches.
+
+2. Key objects:  
+    LibraryBranch
+    Book
+    Member
+
+3. Build out each class: 
+
+branchName: String
+
+address: String
+
+bookCount: int 
+
+memberCount: int
+
+Object #1 Class Name: LibraryBranch
+-------------
+Attributes:
+
+branchName: String
+
+address: String
+
+bookCount: int 
+
+memberCount: int
+
+Methods:
+addBook(newBook: Book)
+
+adds a book to the branch
+
+registerMember(newMember: Member)
+
+adds a new member
+
+showBranchInfo()
+
+shows the name, address, and counts
+===================================
+Object #2 Class Name: Book
+-------------
+Attributes:
+
+bookID: int
+
+title: String
+
+author: String
+
+isCheckedOut: boolean
+
+borrowedBy: Member
+
+Methods:
+
+checkOut(member: Member)
+
+returnBook()
+
+showBookInfo()
+
+===================================
+Object #3 Class Name: Member
+-------------
+Attributes:
+
+memberID: int
+
+name: String
+
+email: String
+
+borrowedBook: Book
+
+Methods:
+
+borrowBook(book: Book)
+
+returnBook(book: Book)
+
+showMemberInfo()

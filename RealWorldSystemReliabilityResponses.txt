@@ -1,0 +1,30 @@
+Cash App Double Charge Glitch
+
+1. What specific aspect of the software was unreliable? In other words, how did the app behave in an unexpected way?
+software's transaction processing system for the Cash Card failed, it make the app to duplicate charges for a single purchase. This caused the app to behave unexpectedly by recording two identical transactions instead of just one
+
+2. How did the unreliability of the system impact the user?
+Customers lost money, and some saw their balances go negative, causing stress.
+
+3. How did the unreliability of the system impact the company?
+The company lost customer trust and had to spend time and money to fix the problem and give refunds. 
+
+4. What could have been done to prevent the glitch?
+the app should be testing before the app update and having a way to stop repeat charges.
+
+------------------------------
+Chase Check Glitch
+
+1. What specific aspect of the software was unreliable? In other words, how did the app behave in an unexpected way?
+ In the check deposit system let people withdraw money right after depositing a bad check.
+
+
+2. How did the unreliability of the system impact the user?
+Users who took advantage of this got into trouble and ended up with large negative balances.
+
+3. How did the unreliability of the system impact the company?
+Chase lost money from the fraud, had to spend time fixing the issue and lost publicity. 
+
+4. What could have been done to prevent the glitch?
+
+The bank should have held the money from deposited checks until they were confirmed as valid.

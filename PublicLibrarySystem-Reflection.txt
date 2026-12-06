@@ -1,0 +1,28 @@
+1. In what ways did you use the concept of abstraction in the outline and diagram of your library system program?
+
+I used abstraction by showing only the main parts of the program the library, books, and members.
+
+
+
+2. What the benefits of outlining and diagramming a program before starting to develop the code? What are the challenges?
+
+Benefits:
+
+Helps plan the program
+
+Makes it easier to manuver around and see how everything fits together
+
+saves time
+
+Challenges:
+
+Takes time to make
+
+may need to update later on
+
+
+
+3. What's the role of the lines connecting the classes in the full program diagram? Why are they important?
+
+
+The lines show how the classes are connected. They are important because they help show which parts of the program work together

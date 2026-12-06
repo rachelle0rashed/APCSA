@@ -1,0 +1,45 @@
+// Write your CoffeeCard class here
+
+public class CoffeeCard
+{
+    private int threshold;
+    private int count;
+    
+    public CoffeeCard(int n)
+    {
+        threshold = n;
+        count = 0;
+    }
+    
+    public CoffeeCard()
+    {
+        threshold = 10;
+        count = 0;
+    }
+    
+    
+    
+    
+    
+    
+    
+    public boolean purchaseCoffee()
+    {
+    
+        count++;
+        if (count == threshold)
+        {
+            count = 0; 
+            return true;
+        }
+        
+        return false;
+    }
+    
+    
+    public int getCoffeeCount()
+    {
+        return count;
+        
+    }
+}
