@@ -1,0 +1,55 @@
+public class Scoreboard
+{
+    //instance vars
+    private String team1; 
+    private String team2;
+    private int score1;
+    private int score2;
+    
+    //Team 1 start
+    private boolean isTeam1Active;
+    
+    
+    //constuctor
+    public Scoreboard(String team1, String team2)
+    {
+        this.team1 = team1;
+        this.team2 = team2;
+        this.score1 = score1;
+        this.score2 = score2;
+        this.isTeam1Active = true;
+    }
+    
+    // recordPlay()
+    public void recordPlay(int points)
+    {
+        if(points > 0)
+        {
+            if(isTeam1Active)
+            {
+                score1 += points;
+            }
+            else
+            {
+                score2 += points;
+            }
+        }
+        else
+        {
+            isTeam1Active = !isTeam1Active;
+        }    
+    }
+    
+    //results
+    public String getScore()
+    {
+        if(isTeam1Active)
+        {
+            return score1 + "-" + score2 + "-" + team1;
+        }
+        else 
+        {
+            return score1 + "-" + score2 + "-" + team2;
+        }
+    }
+}

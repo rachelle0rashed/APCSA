@@ -1,0 +1,81 @@
+public class BoxOfCandy
+{
+    /** box contains at least one row and is initialized in the constructor. */
+    private Candy[][] box;
+
+    /**
+     * Moves one piece of candy in column col, if necessary and possible, so that the
+     * box element in row 0 of column col contains a piece of candy, as described in part (a).
+     * Returns false if there is no piece of candy in column col and returns true otherwise.
+     * Precondition: col is a valid column index in box.
+     */
+    public boolean moveCandyToFirstRow(int col)
+    {
+        /* to be implemented in part (a) */
+        
+        //If the element at row 0 and column col already contains a piece of candy, then box is unchanged and the method returns true
+        //check if row zero already got candy
+        
+        if(box[0][col] != null)
+        {
+            return true;
+        }
+        
+        //Search through the other rows in the same column
+        
+        
+        for(int r = 1; r < box.length; r++)
+        {
+            //If the element at row 0 and column col does not contain a piece of candy, then the //method searches the remaining rows of column col for a piece of candy
+            
+            if(box[r][col] != null)
+            
+            //move the candy to row 0
+            
+            //If a piece of candy can be found in column col, it is moved to row 0, its //previous location is set to null, and the method returns true
+            
+            {
+                box[0][col] = box[r][col];
+                
+                // Set previous location to null
+                
+                box[r][col] = null;
+                return true;
+            }
+        }
+        //otherwise, the method returns false
+        return false; 
+    }
+
+    /**
+     * Removes from box and returns a piece of candy with flavor specified by the parameter, or
+     * returns null if no such piece is found, as described in part (b)
+     */
+    public Candy removeNextByFlavor(String flavor)
+    {
+        /* to be implemented in part (b) */
+        
+        
+        //in loop removing loop backwards from row box.length - 1 to 0 and loop forward in cols //
+        //from 0 to box[row].length - 1
+        
+        for(int r = box.length - 1; r >= 0; r--)
+        {
+            for(int c = 0; c < box[r].length - 1; c++)
+            {
+            //check if the candy exists and matches with the desired flavor
+                if(box[r][col] != null && box[r][c].getFlavor().equals(flavor))
+                {
+                    Candy found = box[r][c]; //FOUND THE CANDY Yippee
+                    
+                    box[r][c] = null; //removing candy and eat it
+                    return found; //Returning the candy in this method yes in irl no
+                }
+            }
+        }
+        return null; //flavor dont exist
+        
+    }
+
+    // There may be instance variables, constructors, and methods that are not shown.
+}

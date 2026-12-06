@@ -1,0 +1,55 @@
+public class SignedText 
+{
+    private String firstName;
+    private String lastName;
+    
+    public SignedText(String firstName, String lastName)
+    {
+        this.firstName = firstName;
+        this.lastName = lastName;
+    }
+    
+    public String getSignature()
+    {
+        if(firstName.equals(""))
+        {
+            return lastName;
+        }
+        else 
+        {
+            return firstName.substring(0,1) + "-" + lastName;
+        }
+    }
+    
+    public String addSignature(String text)
+    {   
+        //Signature in a var
+        String sig = getSignature();
+        
+        //1 The Signature is at the beginning 
+        
+        if(text.startsWith(sig)
+        {
+            // returned String is the value of the original parameter with the signature removed from the beginning and appended to the end of the parameter
+            
+            return text.substring(sig.length()) + sig;
+        }
+        
+        
+        //2 The Signature is at the end
+        
+        if(text.endsWith(sig)
+        {
+            // String is the unchanged value of the parameter
+            return text;
+        }
+        
+        
+        //3 The Signature is not there
+        
+        // String is the value of the parameter with the signature added to the end.
+        return str + sig;
+    }
+
+
+}

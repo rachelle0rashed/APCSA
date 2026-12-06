@@ -1,0 +1,68 @@
+/** A single round of the tournament */
+public class Round
+{
+    /** The list of competitors participating in this round */
+    private ArrayList<Competitor> competitorList;
+    
+    /** Initializes competitorList, as described in part (a) */
+    public Round(String[] names)
+    { 
+        /* to be implemented in part (a) */ 
+        
+        competitorList = new ArrayList<Competitor>();
+        
+        for(int i = 0; i < names.length; i++)
+        {
+            competitorList.add(new Competitor(names[i], i+1));
+        }
+        
+    }
+    
+    
+    /**
+    * Creates an ArrayList of Match objects for the next round
+    * of the tournament, as described in part (b)
+    * Preconditions: competitorList contains at least one element.
+    * competitorList is ordered from best to worst rank.
+    * Postcondition: competitorList is unchanged.
+    */
+    public ArrayList<Match> buildMatches()
+    { 
+        /* to be implemented in part (b) */ 
+        
+        ArrayList<Match> matches = new ArrayList<Match>();
+        
+        //best
+        int start = 0;
+        
+        // worst
+        int end = competitorList.size() - 1;
+        
+        // if odd num, skip the best ranked competitor
+        if(competitorList.size() % 2 == 1)
+        {
+            start = 1;
+        }
+        
+        
+        while(start<end)
+        {
+            //get competitors at current positions
+            Competitor c1 = competitorList.get(start);
+            Competitor c2 = competitorList.get(end);
+            
+            //create match and add to list
+            matches.add(new Match(c1, c2));
+            
+            start++;
+            end--;
+        }
+        //return completed list of matches
+        return matches;
+        
+    }
+    
+    
+    /* There may be instance variables, constructors,
+    and methods that are not shown. */
+}
