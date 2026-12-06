@@ -1,0 +1,4 @@
+public static int lockCombinations(int numValues, int numKeys)
+{
+    return numValues * numKeys;
+}

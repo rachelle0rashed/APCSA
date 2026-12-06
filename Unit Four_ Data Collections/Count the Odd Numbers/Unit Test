@@ -1,0 +1,21 @@
+public int countOdd(int[] arr, int len)
+{
+    //Base case; if the length is 0 there are no elements
+    
+    if (len <= 0)
+    {
+        return 0;
+    }
+    
+    // check if the current element at the current len is odd')
+    if (arr[len - 1] % 2 != 0)
+    {
+        // "its odd"
+        return 1 + countOdd(arr, len - 1);
+    }
+    else
+    {
+        //"its even"
+        return countOdd(arr, len - 1);
+    }
+}

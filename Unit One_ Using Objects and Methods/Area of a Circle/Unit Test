@@ -1,0 +1,6 @@
+public static double getArea(double diameter)
+{
+    double radius = diameter/2;
+    
+    return Math.PI * Math.pow(radius, 2);
+}

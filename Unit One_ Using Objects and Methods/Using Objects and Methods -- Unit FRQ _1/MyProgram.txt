@@ -1,0 +1,73 @@
+public class Account 
+{
+    private String name;
+    private double balance;
+
+    /**
+     * Creates an account with a user's name and
+     * starting balance.
+     */
+     
+    
+    public Account(String userName, double accountBalance) 
+    {
+        /* to be implemented in part (a) */
+        name = username;
+        balance = startingBalance;
+    }
+    
+    /**
+     * Creates an account with just the user's name
+     * and sets the account balance to a default value
+     * of 0.0
+     */
+    public Account(String userName) 
+    {
+        /* to be implemented in part (a) */
+        name = username;
+        balence = 0.0
+    }
+    
+    /**
+     * Adds the specified amount to the account balance.
+     */
+    public void deposit(double amount) 
+    {
+        /* to be implemented in part (b) */
+        balance += amount 
+    }
+    
+    /**
+     * Removes the specified amount from the account balance.
+     */
+    public void withdraw(double amount) 
+    {
+        /* to be implemented in part (b) */
+    }
+}
+    public double getBalance()
+    {
+        return balance
+    }
+    
+
+=============================================================
+
+public class AccountRunner
+{
+    public static void main(String[] args)
+    {
+        /* to be implemented in part (c) */
+        Account acc1 = new Account("Bob", 100.0);
+        Account acc2 = new Account("Jack", 200.0);
+        
+        acc1.deposit(50.0);
+        acc1.withdraw(20.0);
+        acc2.deposit(100.0);
+        acc2.withdraw(50.0);
+        
+        System.out.println("Bob's balance: " + acc1.getBalance())
+        System.out.println("Jack's balance: " + acc2.getBalance())
+        
+    }
+}

@@ -1,0 +1,23 @@
+public static int digitOfPi(int digit)
+{
+   String piString = String.valueOf(Math.PI);
+   
+   if(digit<0)
+   {
+       System.out.println("Digit must be non-negative.");
+       
+   }
+   
+   int dotIndex = piString.indexOf('.');
+   
+   if (digit == 0)
+   {
+       return piString.charAt(0) - '0';
+   }
+   
+   int targetIndex = dotIndex + digit;
+   
+   
+   
+   return piString.charAt(targetIndex) - '0';
+}

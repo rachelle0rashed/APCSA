@@ -1,0 +1,37 @@
+import java.util.Scanner;
+
+public class WeeklyExpenses 
+{
+    public static void main(String[] args) 
+    {
+        // Create a Scanner object to read input from the user
+        Scanner input = new Scanner(System.in);
+        
+        /* Add your code for steps 1 - 6 here */
+    
+        // Step 1 Find the amount spend on food in double
+        System.out.print("Enter the amount spent on food: ");
+        double food = input.next.Double(); 
+        
+        // Step 2 Find the amount spend on transportation in double
+        System.out.print("Enter the amount spent on transportation: ");
+        double transportation = input.next.Double();
+        
+        // Step 3 Find the amount spend on entertainment in double
+        System.out.print("Enter the amount spent on entertainment: ");
+        double entertainment = input.next.Double();
+        
+        // Step 4 Calculate the average and weekly expense using the inputted food, transportation, and
+        //entertainment values.
+        double weekly = food + transportation + entertainment;
+        double average = weekly/2;
+    
+        // Step 5 Print the weekly expense to the user
+        System.out.print("Your total weekly expense is: ");
+        System.out.print(weekly);
+        
+        // Step 6 Print the average weekly expense to the user
+        System.out.print("Your average weekly expense is: ");
+        System.out.print(average);
+    }
+}

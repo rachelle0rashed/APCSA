@@ -1,0 +1,10 @@
+public static int sumStrings(String one, String two)
+{
+    int firstVal = Integer.parseInt(one);
+    
+    int secVal = Integer.parseInt(two);
+    
+    return firstVal + secVal;
+    
+    
+}

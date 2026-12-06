@@ -1,0 +1,96 @@
+====================== CarRepair.java file ====================
+public class CarRepair
+{
+    private int mechanicNum;
+    private int bayNum;
+
+    public CarRepair(int mechanic, int bay)
+    {
+        mechanicNum = mechanic;
+        bayNum = bay;
+    }
+
+    // Returns the assigned mechanic number
+    public int getMechanicNum()
+    {
+        return mechanicNum;
+    }
+
+    // Returns the assigned bay number
+    public int getBayNum()
+    {
+        return bayNum;
+    }
+
+    // Additional constructors and methods may exist but are not shown
+}
+===============================================================
+
+
+==================== RepairSchedule.java file =================
+public class RepairSchedule
+{
+    private ArrayList<CarRepair> schedule;  // List of repair assignments
+    private int numberOfMechanics;          // Number of mechanics at the shop
+
+    /** 
+     * Constructs a RepairSchedule with a specified number of 
+     * mechanics
+     */
+    public RepairSchedule(int numMechanics)
+    {
+        schedule = new ArrayList<CarRepair>();
+        numberOfMechanics = numMechanics;
+    }
+
+    /**
+     * Adds a repair if the mechanic and bay are available.
+     * Returns true if the repair was successfully scheduled, 
+     * false otherwise.
+     * Precondition: 0 ≤ mechanicNum < numberOfMechanics; bayNum ≥ 0
+     */
+    public boolean addRepair(int mechanicNum, int bayNum)
+    {
+        /* to be implemented in part (a) */
+        for (CarRepair repair : schedule)
+        {
+            If (repair.getMechanicNum() == mechanicNum || repair.getBayNum() == bayNum)
+            {
+                return false;
+            }
+        }
+        schedule.add(new CarRepair(mechanicNum, bayNum));
+        return true;
+    }
+
+    /**
+     * Returns an ArrayList containing identifiers of all available
+     * mechanics. If no mechanics are available, returns an empty list
+     */
+    public ArrayList<Integer> availableMechanics()
+    {
+        /* to be implemented in part (b) */
+        ArrayList<Integer> available - new ArrayList<Integer>();
+        
+        for (int i = 0; i < numberOfMechanics; i++)
+        {
+            boolean assigned = false; 
+            for (CarRepair repair : schedule)
+            {
+            
+                if (repair.getMechanicNum() == i)
+                {
+                    assigned = true;
+                }
+            }
+            if (!assigned)
+            {
+                available.add(i);
+            }
+        }
+        return available;
+    }
+
+    // Additional constructors and methods may exist but are not shown
+}
+===============================================================

@@ -1,0 +1,26 @@
+public static ArrayList<Integer> zerosBack(ArrayList<Integer> arr)
+{
+    //new list hold result
+    ArrayList<Integer> result = new ArrayList<Integer>();
+    int zeroCount= 0;
+    
+    //frist pass: add non zero element to the result list
+    for(int num : arr)
+    {
+        if (num!=0)
+        {
+            result.add(num);
+        }
+        else
+        {
+            //count how many zeros we need to add later
+            zeroCount++;
+        }
+    }
+    //second pass: add the zeros to the end of the result list
+    for (int i = 0; i < zeroCount; i++)
+    {
+        result.add(0);
+    }
+    return result;
+}

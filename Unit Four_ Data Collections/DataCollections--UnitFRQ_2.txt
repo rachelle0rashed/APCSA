@@ -1,0 +1,93 @@
+====================== ClassSession.java file ====================
+public class ClassSession
+{
+    /** Returns the name of the subject for this session. */
+    public String getSubject()
+    {
+        /* implementation not shown */
+    }
+
+    /** Returns true if this session is currently scheduled. */
+    public boolean isScheduled()
+    {
+        /* implementation not shown */
+    }
+
+    // Additional variables, constructors, and methods may exist
+    // but are not shown.
+}
+===============================================================
+
+
+====================== WeeklySchedule.java file ====================
+public class WeeklySchedule
+{
+    /** schedule[r][c] represents the session for day r and period c.
+     *  A null entry indicates that no session is stored in that position.
+     */
+    private ClassSession[][] schedule;
+
+    /** Returns the number of scheduled sessions (of any subject)
+     *  on the day given by dayIndex.
+     *
+     *  Precondition: 0 <= dayIndex < schedule.length.
+     */
+    public int countScheduledOnDay(int dayIndex)
+    {
+        /* to be implemented in part (a) */
+        
+        int count = 0; 
+        
+        for (int c = 0; c < schedule[dayIndex].length; c++)
+        {
+            if (schedule[dayIndex][c] != null && schedule[dayIndex] [c].isScheduled())
+            {
+                count++;
+            }
+        }
+        return count;
+    }
+
+    /** Returns the column index (class period) that has the fewest
+     *  scheduled sessions matching the given subject name.
+     *  Only sessions where isScheduled returns true and getSubject
+     *  equals subject are counted.
+     *
+     *  If multiple columns tie for the fewest such sessions, any one
+     *  of their column indices may be returned.
+     *
+     *  Precondition: schedule is non-null, schedule has at least one
+     *  row and one column, and all rows of schedule have the same
+     *  number of columns.
+     */
+    public int periodWithFewestSubject(String subject)
+    {
+        /* to be implemented in part (b) */
+        
+        int fewestPeriod = 0;
+        int fewestCount = Integer.MAX_VALUE;
+        
+        for (int c = 0; c < schedule[0].length; c++)
+        {
+            int count = 0; 
+            
+            for (int r = 0; r < schedule.length; r++)
+            {
+                if (schedule[r][c] != null && schedule[r][c].isScheduled() && schedule[r][c].getSubject().equals(subject))
+            {
+                count++;
+            }
+            if (count < fewestCount)
+            {
+                fewestCount = count;
+                fewestPeriod = c; 
+            }
+            
+        }
+        return fewestPeriod;
+        
+    }
+
+    // Constructors and other methods are not shown.
+}
+===============================================================

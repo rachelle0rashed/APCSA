@@ -1,0 +1,20 @@
+public String intArrayToString(int[] intArray)
+{
+    if(intArray.length == 0)
+    {
+        return "[]";
+    }
+    String result = "[";
+    for(int i = 0; i < intArray.length; i++)
+    {
+        result += intArray[i];
+        
+        if (i < intArray.length - 1)
+        {
+            result += ", ";
+            
+        }
+    }
+    result += "]";
+    return result;
+}

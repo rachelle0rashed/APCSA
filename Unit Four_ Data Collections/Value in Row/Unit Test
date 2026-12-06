@@ -1,0 +1,17 @@
+public static boolean hasValue(int[][] arr, int value, int row)
+{
+    if (row < 0 || row >= arr.length)
+    {
+        return false;
+    }
+    
+    //iterate through each element
+    for(int col = 0; col < arr[row].length; col++)
+    {
+        if(value == arr[row][col])
+        {
+            return true;
+        }
+    }
+    return false;
+}

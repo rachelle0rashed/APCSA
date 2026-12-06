@@ -1,0 +1,6 @@
+public static String repeatThree(String word)
+{
+    String lastThree = word.substring(word.length() - 3);
+    
+    return word + lastThree + lastThree;
+}
