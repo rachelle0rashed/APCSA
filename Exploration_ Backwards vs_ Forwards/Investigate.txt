@@ -1,0 +1,44 @@
+1. In the removeForward method, what happens to the list immediately
+after an item is removed? Which direction do the remaining elements
+shift (toward the start or end of the list)? Do their index positions
+increase or decrease?
+
+When an item is removed from the list in the 'removeFoward' method, the 
+ArrayList immediately becomes shorter by one element. All elements that come after 
+the removed item shift toward the start of the list to fill the empty 
+space. As a result of this shift, the index position of those remaining 
+elements decrease by one. 
+
+
+2. After an item is removed in the forward loop, which index does 
+the loop check next? Does the loop check the element that just moved
+into the removed spot?
+
+After an item is removed in the forward loop, the loop moves on to the next index 
+value by increasing the index by one. Because of this, the loop does 
+not check the element that just moved into the removed spot. That element
+is skipped, which is why some matching items may not be removed. 
+
+
+3. In the removeBackward method, which direction does the loop move?
+After an item is removed, are any elements skipped?
+
+In the 'removeBackward' method, the loop moves backward from the end of
+the list toward the start. After an item is removed, no element are 
+skipped because removing an element does not affect the indexes of the
+elements that that loop has not checked it yet.
+
+
+4. Why does removing elements starting from the end of the list 
+avoid skipping items?
+
+Removing elements from the end of the list avoids skipping items
+because the elements you didnt check yet, stays in the same positions. 
+Since nothing shifts past the current index, every item gets checked. 
+
+5. Look at the results of both methods. Which one removed all the
+target items? What part of that method made it work better?
+
+The 'removeBackward' method removed all the target items. It worked
+better because it looped backward from the end of the list, which prevented 
+elements from skipped when items were removed.

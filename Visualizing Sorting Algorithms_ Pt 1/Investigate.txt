@@ -1,0 +1,20 @@
+You can use this file to record any observations
+
+How do the algorithms compare with relatively small numbers of items in the list (less than 10)?
+
+Both algorithms perform so quickly that the speed difference is so faster that you barley could 
+even notice. In this scenario, Insertion sorts is technically more efficent because it simpler and faster for small
+real world tasks.
+
+
+
+What happens as you increase the the number of items on a list? What do you observe?
+
+As the number of items increases both selection sort and insertion
+sort become noticeably slower. Selection sort slows down at a slow
+and predictable rate because it always checks every remaining item,
+no matter how the order of the list is. Insertion sorts also slows
+down, but it usually performs fewer operations when the list is 
+partially sorted, so it tends to scale a bit faster. Overall 
+insertation sorts appears faster for larger list because it 
+avoids unnecessary comparisons and shifts when possible

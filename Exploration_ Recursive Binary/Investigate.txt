@@ -1,0 +1,32 @@
+1. Output prediction when searching for index1:
+
+When searching for 6, the program will print three search states 
+and return index 1 as the position of the target. 
+
+
+2. Run the program to test your prediction.
+
+I was correct
+
+
+3. What's the difference between lines 9 and 10? Output
+prediction for index2?
+
+Line 9 searches for 6 and stores the result in index1, while line 10
+would search for 30 and store the result in index2. 
+
+for index2, the search would check the middle(19), then the right half, and find 30
+at the index 5, so it would return 5.
+
+
+4. Run the program to test your prediction.
+
+I was correct
+
+5. What's the difference between lines 9 and 10 and 11? Output
+prediction for index3?
+
+Lines 9 and 10 search for values that exist in the array (6 and 30), while
+line 11 searches for 40, which is not in the array.
+For index3, the method will keep narrowing the range until begin > end,
+print a final "Last test, target not found!" message, and return -1

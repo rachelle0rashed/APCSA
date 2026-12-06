@@ -1,0 +1,21 @@
+1. Output prediction when sorting arr1:
+
+first [3, 1, 2]
+then [1, 3, 2] after inserting 1
+finally [1, 2, 3] after inserting 2
+
+3. Why did we add the if (shifted) statement on line 50?
+Can you think of a scenario when the sorted 
+values won't shift for a given unsorted value?
+
+The if(shifted) statement prevents printing the array when no changes
+were made during an iteration. For example, if the unsorted value is already
+larger than everything to its left (like inserting 6 into [1, 3, 4, 5, 6, 2], no shifting
+occurs.
+
+
+4. Output prediction when sorting arr2:
+
+first [5, 3, 4, 1, 6, 2]
+then [3, 5, 4, 1, 6, 2],[3, 4, 5, 1, 6, 2], [1, 3, 4, 5, 6, 2]
+finally [1, 2, 3, 4, 5, 6]

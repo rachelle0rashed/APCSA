@@ -1,0 +1,32 @@
+1. Why does the length of both arrays have a
+larger values than their highest indexes?
+
+Array start couting at 0 instead of 1. So if array has 3 elements, the 
+indexes are 0, 1 and 2, That means the lenght is 3, but highest index is 2.
+
+
+2. What are the default values in the string 
+array `words` before assigning the new values? 
+Print a value before the assignment lines to 
+confirm your answer.
+
+Before I assiag any values, the String array elements are null. 
+That's because Java gives objects arrays a defult value of null until 
+we put something in them. 
+
+
+3. What happens if you try to assign a new value
+of 9.9 to the first element in the `numbers` array?
+Why? Test it to confirm.
+
+If I try ro assign 9.9 to the first element of the numbers array, I get an
+error. This is because the 'number' array stores integers, and 9.9 is a decimal
+(a double). Java doesn't let me put a decimal into an int array/
+
+
+4. What happens if you include the code `words[2] = "!";`
+immediately after the current assignment statements 
+(before the print statements) for `words` array. Why?
+
+If I try to assign "word[2] = "!", the program will crash with an error. That's because the words array only has 2 elements 
+(indexes 0 and 2). Index 2 doesn't exist, so Java throws an "ArrayIndexOutOfBoundsException".

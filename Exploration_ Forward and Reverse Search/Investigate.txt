@@ -1,0 +1,45 @@
+1. Based on the 2D array `goldMedals` and the 
+algorithm outlined in `findNumGoldMedals`, how
+many loop iterations will execute before the 
+year 1992 is found?
+
+The loop will execute 9 iterations before finding the year 1992, because it checks
+each row in order from 2024 down to 1992. it stops once it reaches the row
+containing 1992, which is the 9th row in the array. 
+
+
+2. Think back to the lesson on 2D Array Traversals
+-- is this algorithm an example of row-major or 
+column-major traversal? Why?
+
+This algorithm is an example of row-major traversal because it goes through
+the array row by row, checking the first column of each row before moving to the 
+next row. It does not traverse down a column first, which would be column - major
+traversal.
+
+
+6. How did the number of passes through the 2D 
+array change when switching from the forward to
+the reverse method?
+
+When switching to the reverse method, the number of passes 
+through the array decreased. The forward search required 9 passes
+to find 1992, while the reverse search only required 2 passes. 
+This shows that searching from the end can be more efficient when the 
+target is near the bottom of the array.
+
+
+7. Imagine you have a very large dataset that includes
+every country for every year of the Olympics. Why do
+you think a reverse method like this could help improve
+the search efficiency of the program? In other words,
+how could the ability to choose which end of the array
+to start the search from impact how long it takes the
+program to run?
+
+A reverse method can improve efficiency because it lets you start
+the search closer to the data you're most likely to need, such as
+the most recent Olypics. If the target year is near the end of the array, 
+starting from the end reduces the number of passes and speeds up the
+search. Being able to choose the starting point can significally decrease
+runtime in a large dataset table.

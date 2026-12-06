@@ -1,0 +1,32 @@
+New name for mysteryAlgorithm1: maxSalesForProduct
+Description of method: Calculates and returns the highest daily sales value for a given product across an entire week.
+
+maxSalesForProduct correctly finds the highest daily sales values
+for a given product by comparing that product's sales across all days
+of the week. 
+
+It starts with the first day's value and updates it whenever 
+a higher value is found. This matches the method's description exactly.
+
+====================================
+New name for mysteryAlgorithm2: getTotalSalesForDay
+Description of method: Calculates and returns the total sales revenue for all products on a specific day.
+
+getTotalSalesForDay calculates the total sales revenue for a specific day by
+adding together the sales values of all products for the day.
+
+It loops through
+each product's sales and accumulates the sum. The final total is then returned. 
+
+
+
+
+====================================
+New name for mysteryAlgorithm3: printDaysBelowSalesThresholdPerProduct
+Description of method: This method prints how many days each product's sales were below a specific dollar amount.
+
+printDaysBelowSalesThresholdPerProduct counts how many days each product had sales below a given
+dollar threshold.
+
+It checks every day's sales for each product and increments a counter when the value
+is below the specified amount. The method then prints the number of days for each product.

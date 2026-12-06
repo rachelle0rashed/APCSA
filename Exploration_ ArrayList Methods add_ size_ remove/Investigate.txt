@@ -1,0 +1,84 @@
+1. Just by looking at line 7, how can you determine 
+what type of elements this ArrayList will hold?
+
+This ArrayList will hold String objects because is it declared
+as ArrayList<String>. The type inside the angle brackets <String>
+specifies the type of elements the list can store. 
+
+2. Lines 9-11 use the `add` method. What does this
+method do? How do you know?
+
+The add methods will add this elements to the ArrayList
+fruit. We know this because each call to add includes a String, 
+and when the list is printed afterward, those String appear in the list.
+
+
+3. Line 15 uses the `add` method as the condition for
+an if statement. What else does this tell you about 
+the value that the `add` method returns?
+
+This condition tells me that if "Mangos" are added to the 
+ArrayList then print out "I am adding mangoes. They are my favorite!".
+This tells us that the add method returns true when an item is added
+
+4. Line 20 uses the `size` method. What does this 
+method do? How do you know?
+
+The size method tells how many elements are in the ArrayList.
+I know this because the number it returns matches how many items are in the list 
+when it is printed.
+
+5. Lines 22-23 use a different version of the `add` 
+method. What is different about the how the `add` method
+is called in these lines? 
+
+In these lines, the add method uses 2 parameters. The
+first parameter is the index where the item should be placed,
+and the second parameter is the element being added. 
+
+6. Explore this method by changing the values of the 
+`int` parameter on lines 22-23. How does this impact 
+the program? 
+
+Changing the int value changes where the new element is 
+placed in the ArrayList. If a smaller number is used, the element
+is added closer to the beginning. If a larger number is used, 
+the element is added closer to the end of the list.
+
+
+7. Based on your exploration, what does this version of
+the `add` method do? What does this reveal about the 
+numbering of indices in ArrayLists?
+
+This version of the add method insert an elements at a 
+specific index instead of just adding it to the end of the list. 
+This shows that ArrayList indices start at 0, meaning the first
+elements is at index 0, the seconed at index 1, and so on and so forth. 
+
+
+8. Try changing the condition of the if statement on line
+15 so that it behaves like the `add` methods in lines 
+22-23. What happens?
+
+If ou change the add method in the if statement to use two parameters, 
+the program will not compile. This happens because the version of the 
+add method that takes an index does not return a boolean value, so it 
+cannot be used as a condition if an if statment. 
+
+9. Compare and contrast the two different `add` methods.
+How are they similar? How are they different?
+
+Both versions of the add method are similar because they add elements 
+to an ArrayList. However, they are different in how they work. One 
+version adds an elements to the end of the list and return a boolean. 
+The other version adds an element at a specific index and does not return
+a value. This means only the first version can be used in an if statement.
+
+
+10. Lines 26 uses the `remove` method. What does this
+method do? How do you know?
+
+The remove method deletes an element from the ArrayList at the given
+index. I know this because after the nethod is called, the list becomes shorter
+and the method is called, the list becomes shorter and the element
+at that index is no longer in the list when it is printed.

@@ -1,0 +1,43 @@
+1. Output prediction when sorting arr1:
+
+When arr1 = {3, 1, 2} is sorted, the program first 
+prints [3, 1, 2], then [1, 3, 2] after the first swap.
+Finally [1, 2. 3] after the second swap.
+
+
+yes i was correct
+
+
+3. Which specific lines of code drive the 
+three main stages of the selection sort 
+(i.e. moving the current index, finding the
+minimum, and swapping the minimum)?
+
+The currentndex is moved by the for loop in selectionSort,
+which steps through the array one position at a time. The 
+minimum value is found by calling findMin(arr,curIndex), which 
+searches the unsorted portion of the array. The minimum value is then
+placed in the correct posistion by the swap(arr, curIndex, minIndex)
+statments.
+
+
+
+4. What's the point of the if statement on
+line 29? Can you think of a scenario where 
+the condition would evaluate to false?
+
+The if statement is there to prevent swapping when it isn't
+needed. The condition is false when the current position already
+has the smallest value, so no swap has to happen. For example, if 
+that part of the array is already sorted.
+
+
+
+5. Output prediction when sorting arr2:
+
+[5, 3, 4, 1, 6, 1]
+[1, 3, 4, 5, 6, 2]
+[1, 2, 4, 5, 6, 3]
+[1, 2, 3, 5, 6, 4]
+[1, 2, 3, 4, 6, 5]
+[1, 2, 3, 4, 5, 6]

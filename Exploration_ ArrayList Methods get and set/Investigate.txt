@@ -1,0 +1,19 @@
+1. Line 18 uses the `get` method. Explore 
+this method by changing the parameter. How does this impact the program?
+
+
+2. Based on your exploration, what does the `get` method do?
+
+
+3. Lines 25 and 27 use the `set` method. Explore this 
+method by changing the parameters. How does this impact the program?
+
+
+4. What does line 26 print?
+
+
+5. How are lines 25 and 27 different?  In general, what are the 
+return values for the `get` and `set` methods? 
+
+
+6. Based on your exploration, what does the `set` method do?

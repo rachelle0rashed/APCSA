@@ -1,0 +1,35 @@
+1. What are the valid indexes for the 2D array's
+rows and columns?
+
+The 2D array has 4 rows and 5 columns, and Java uses zero-based
+indexing. So the vaild row indexes are 0-3, and the valid column 
+indexes are 0-4. 
+
+
+2. What is the value of `gradebook[2][3]`?
+
+90
+3rd row 4th column
+
+
+3. What is the value of `gradebook[2]`? If you try printing
+that code, you get a funny output. Why?
+
+gradebook[2] is the entire third row of the array: {85, 56, 91, 90, 65}.
+When you try to print it directly, Java shows a weird value because it's
+printing the array's memory reference, not the actual content of the array.
+
+
+4. What is value of `gradebook.length()`?
+There is no value for gradebook.lenght() because arrays in Java 
+don't have a length() method. The correct value is gradebook.length, which is 4, 
+since there are 4 quiz rows in the 2D array.
+
+
+
+5. What is the value of `gradebook[0].length()`?
+
+gradebook[0].length = 5
+
+The parentheses don't belong there because length is a field, not a method 
+this row has 5 student grades.
