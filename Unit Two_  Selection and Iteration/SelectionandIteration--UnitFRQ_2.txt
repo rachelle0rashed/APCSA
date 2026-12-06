@@ -1,0 +1,76 @@
+public class CellConnection
+{
+    /**
+     * The signal strength and frequency of the connection, along
+     * with the status of the connection. Initialized in the
+     * constuctor to minimum values and false connection.
+     */
+    private int strength;
+    private int frequency;
+    private boolean connected;
+
+    /** 
+     * Finds a new available signal. 
+     * Updates frequency and strength.
+     */
+    private void getAvailableSignal()
+    {
+        // to be implemented in part (a)
+        
+        frequency = (int)(Math.random() * 51 + 600;
+        
+        strength = (int)(Math.random() * 6) + 5;
+        
+    }
+
+    /**
+     * Determines if the current signal is good for a connection.
+     * Signal strength must be greater than minStrength and frequency
+     * must be a multiple of 3.
+     */
+    private boolean goodConnection(int minStrength)
+    {
+        // to be implemented in part (b)
+        if(strength > minStrength && frequency % 3 == 0)
+        { 
+            return true;
+        }
+        else
+        {   
+            return false;
+        }
+    }
+
+    /**
+     * Attempts to connect to a tower by repeatedly adjusting
+     * frequency and strength until a good connection is made. If
+     * connection is made, strength is returned, otherwise -1 if
+     * greater than 10 attempts to connect.
+     */
+    public int attemptToConnect(int minStrength)
+    {
+        // to be implemented in part (c)
+        int attempts = 0;
+        
+        while(attempts < 10)
+        {
+            getAvailableSignal();
+            attempts++;
+            
+            if(goodConnection(minStrength))
+            {
+                connected = true;
+                
+                System.out.println("Connected after " + attempts + " tries");
+                return strength; 
+                
+            }
+        connected = false;
+        System.out.println("No good connection found after 10 tries.");
+        return -1;
+        }
+    }
+
+    // There may be instance variables, constructors, and methods
+    // that are not shown
+}

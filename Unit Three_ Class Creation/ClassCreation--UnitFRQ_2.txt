@@ -1,0 +1,49 @@
+// Write your Book class here
+
+public class Book
+{
+    private String title;
+    private String author;
+    private int bookID;
+    private boolean checkedOut;
+    
+    private int transactionCounter = 0;
+    
+
+    public Book(String t, String a)
+    {
+        title = t; 
+        author = a;
+        checkedOut = false; 
+        transactionCounter++;
+        bookID = transactionCounter;
+    }
+    
+    public String checkedOut()
+    {
+        if (checkedOut)
+        {
+            return title + " is already checked out.";
+        }
+        else
+        {
+            checkedOut = true; 
+            transactionCounter++; 
+            return "Transaction " + transactionCounter + ": " + title + " by " + author + " (ID: " + bookID + " ) checked out.";
+            
+        }
+    }
+    public String returnBook()
+    {
+        if (!checkedOut)
+        {
+            return title + " was not checked out.”;
+        }
+        else
+        {
+            checkedOut = false; 
+            return title + " has been returned.”;
+            
+        }
+    }
+}

@@ -1,0 +1,64 @@
+public class UserAccount
+{
+    // (a) Instance variable declarations with appropriate access
+            private String username;
+            private String email;
+            private int birthYear;
+
+
+    // (b) Constructor with parameters
+    
+    pubilc UserAccount(String user, String email1, int birthYear1)
+    {
+        username = user;
+        email = email1;
+        birthYear = birthYear1;
+    
+    }
+
+
+    // (b) No-parameter constructor
+    pubilc UserAccount()
+    {
+        username = "default";
+        email = default;
+        birthYear = 2000;
+    
+    }
+
+
+    // Returns the user's username
+    [ACCESS] String getUsername()
+    {
+        // to be implemented in part (c)
+        return username
+
+    }
+    
+    // Returns the user's email
+    [ACCESS] String getEmail()
+    {
+        // to be implemented in part (c)
+        return email
+
+    }
+
+    // Computes and returns the user's current age
+    [ACCESS] int getAge(int currentYear)
+    {
+        // to be implemented in part (c)
+        return currentYear - birthYear
+
+    }
+}
+
+=================================================
+
+(d) Write your short response here:
+
+1. I chose private for the instance variables to protect user data from being changed directly by other classes. I made the construtors and get methods public so the class can still be used and accessed safely. 
+
+2. Keeping variables private helps protects sensitive information like email and birth years from getting exposed of editied incorrectly. 
+
+3. A major ethical concern is the risk of exposing personal user information of social media. By using encapsulation and limiting access to private 
+data the class design help reduce the risk and hadles the data responsible.

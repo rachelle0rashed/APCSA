@@ -1,0 +1,46 @@
+public class PacketInspector
+{
+    /**
+     * Returns true if packet starts and ends with the same 
+     * character and has an even length.
+     * Precondition: packet is not null
+     */
+    public boolean isValidPacket(String packet)
+    {
+        // to be implemented in part (a)
+        if (packet == null || packet.length() == 0) //check if packet length is empty
+        {
+            return false;
+        }
+        boolean sameEnds = packet.charAt(0) == packet.charAt(packet.length()-1);
+        
+        boolean evenlength = packet.length() % 2 == 0;
+        
+        return sameEnds && evenLength;
+    }
+    
+    /**
+     * Counts the number of valid packets in a given string 
+     * of packet data. Packet data contains packet strings 
+     * separated by a single space.
+     * Precondition: data is not null
+     */
+    public int countValidPackets(String data)
+    {
+        // to be implemented in part (b)
+        
+        String[] packets = data.split(" ");
+        
+        int counter = 0;
+        
+        for(int i = 0; i < packets.length; i++)
+        {
+            String packet = packets[i];
+            if(isVaildPacket(packet))
+            {
+                counter++;
+            }
+        }
+        return counter;
+    }
+}

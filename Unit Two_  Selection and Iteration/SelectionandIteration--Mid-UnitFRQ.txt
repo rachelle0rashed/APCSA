@@ -1,0 +1,78 @@
+public class WaterQualityMonitor
+{
+    private double recordedPH;
+    
+    /** 
+     * Records the pH level of a water sample.
+     * If pHLevel is less than 0.0, records 0.0.
+     * If pHLevel is greater than 14.0, records 14.0.
+     * Otherwise, records the provided pHLevel.
+     */
+    
+     
+     
+    public void recordPH(double pHLevel)
+    {
+        /* to be implemented in part (a) */
+
+     
+        if (phLevel < 0.0)
+        {
+            recordedPH = 0.0;
+        }
+        else if (phLevel > 14.0)
+        {
+            recordedPH = 14.0;
+        }
+        else
+        {
+            recordedPH = phLevel;
+        }
+    }
+    
+    /** 
+     * Returns "acidic", "neutral", or "basic" depending on the recorded pH.
+     * Precondition: Assumes recordedPH has been initialized.
+     */
+    public String getWaterType()
+    {
+        /* to be implemented in part (b) */
+        
+        if (recordedPH < 7.0)
+        {
+            return "acidic";
+        }
+        else if (recordedPH == 7.0)
+        {
+
+            return "netural";
+            
+        }  
+        else
+        {
+        
+            return "basic";
+        }
+        
+    }
+    
+    /** 
+     * Checks whether the recorded pH is within 0.5 of the expectedPH,
+     * returning true if so, false otherwise.
+     * Precondition: Assumes recordedPH has been initialized.
+     */
+    public boolean checkSample(double expectedPH)
+    {
+        /* to be implemented in part (c) */
+        
+        double difference = recordedPh - expectedPH;
+        if (difference <= 0.5)
+        {
+            return true;
+        }
+        else
+        {   
+            return false;
+        }
+    }
+}
