@@ -1,0 +1,32 @@
+1. What line of code uses the split method?
+
+line 25
+
+The program takes a single line of text from the file and divides it
+into the individual words. the space " " tells java to split the line whereever there 
+is a space. Each word is then stored in the arrayLine, so the program
+can check each word separately to see if it matches the target word "shake".
+
+
+2. What delimiter is used, and why is it appropriate for 
+this program?
+
+The program uses a space " " as the delimiter. This works because
+words in a senetence are separated by spaces. Splitting the line by 
+spaces lets the program look at each word on its own and count how many times 
+"shake" appears.
+
+
+3. When the program reads the first line of the song file
+("I stay out too late"), what is the value of arrayLine?
+
+When the program reads the first line "I stay out too late", the split
+method puts each word into the array 'arrayline'. The array will have
+these 5 elements "I", "stay" , "out" "too" and "late".
+
+4. In your own words, explain what is happening in the for 
+loop on lines 27-33.
+
+In this for loop the program looks at each word in the line one by one. 
+If the word "shake", it adds 1 to the 'numShakes' count. This counts
+how many times 'shakes' appears in that line.

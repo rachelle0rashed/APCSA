@@ -1,0 +1,119 @@
+Mystery Algorithm 1
+-------------------
+1.  What do you think will happen if you 
+initialize `mysteryNum` to be 1 instead of 0? What about 10?
+
+If mysteryNum is initialzed to 1 instead of 0, the final result will be 1 greater 
+than the sum of all the values in the list because the algorithm adds every element 
+to the starting value. If mysteryNum is initialized to 10 the final result
+will be 10 greater than the original total for the same reason. 
+
+2. Run the program with each change. Did it behave as expected?
+Why or why not?
+
+Yes the program behaved as expected. When mysteryNum was changed to
+1 or 10, the final result increased by that same amount because the 
+algorithm adds all the values in the list to the initial value 
+of mysteryNum. 
+
+3. Reset mysteryNum to 0. Then, change the first value in the 
+babysittingTotals list from 15.50 to 16.00. How will this affect the
+result?
+
+Changing the first value in the babysittingTotals list from 15.50 to 
+16.00 will increase the final result by 0.50 because the algorithm 
+adds every value in the list to calculate the total. Since only one value 
+increased by 0.50, the total sum will also increase by 0.50. 
+
+4. Run the program again. Did the behavior match your prediction?
+
+Yes, the behavior matched my prediction. The final result increased
+by 0.50 because the first value in the list was increased by 0.50, 
+and the algorithm add all the values in the list together. 
+
+
+5. What would be a more meaningful name for the mysteryAlgorithm1
+method and the mysteryNum variable?
+
+mysteryAlgorithm1 --> calculateTotalEarnings - the method finds the total of all the values
+in the list
+
+mysteryNum --> totalEarnings - it stores the running sum of the earnings. 
+
+
+===========================================================
+
+Mystery Algorithm 2
+--------------------
+1. Change the second parameter that is passed into `mysteryAlgorithm2`.
+How do you think this will impact how the algorithm works? 
+Predict the output.
+
+Changing the second parameter changes which numbers are included in the result. 
+If the number is smaller, more values will be returning, and if it is larger, 
+fewer values will be returned. 
+
+
+2. Run the program with your change. Did the algorithm work as expected? 
+What does this reveal about how the algorithm works?
+
+Yes, the algorithm worked as expected. This shows that the method only
+keeps values that are greater than the number passed in.
+
+
+3. What would be better names for the mysteryAlgorithm2 method and the mysteryList variable?
+
+mysteryAlgorithm2 --> getEarningsOverAmount - the method returns values greater than 
+a specified number. 
+
+mysteryList --> filteredList - it stores only the values that meet the coldition. 
+
+
+===========================================================
+
+Mystery Algorithm 3
+--------------------
+1. In the EarningsAnalysisRunner class, change the second parameter
+that is passed into mysteryAlgorithm3 to 10, then 80. How do you 
+think this will impact how the algorithm works? Predict the output.
+
+Changing the number 10 10 or 80 will try to insert it in the list. 10
+is smaller than all the numbers and 80 is larger than all the numbers, 
+so neither may be inserted. The algorithm only inserts numbers that fit
+between 2 values. 
+
+2. Run the program with your change. Did the algorithm work as expected? 
+What does this reveal about how the algorithm works?
+
+Yes, it worked as expected. This shows the method only inserts the number
+if it fits between 2 values.
+
+3. In the EarningsAnalysis class, look at lines 32–33. What are these
+lines doing? What are their values when i = 0?
+
+Line 32-33 get the current value and the next value from the list. When i=0, 
+element1 is 15.5 and element2 is 19.0.
+
+4. What condition is being checked on line 35? What does the if 
+statement ensure?
+
+Line 35 checks if the number to insert is greater than or equal to element1 and less than
+or equal to element2. The if statment ensures that the number is inserted
+in the correct position to keep the list in order. 
+
+5. Comment out the return statement. Run the program. How does this
+impact the program? What purpose does the return serve?
+
+If the return stament is commented out, the number might be inserted mutiple
+times, or the loop will continue even after inseting. The return ensures 
+that the method stops after the number is added once.
+
+6. What would be clearer names for the mysteryAlgorithm3 method and the
+element1 and element2 variables?
+
+mysteryAlgorithm3 --> insertInOrder - the method's purpose is to insert a number into a list while keeping the 
+list in order from smallest to largest. 
+
+element1 --> currentValue - it stores the value at the current position in the list during loop
+
+element2 --> nextValue - it stores the value immediately after currentValue.

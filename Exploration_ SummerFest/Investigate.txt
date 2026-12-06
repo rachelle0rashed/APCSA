@@ -1,0 +1,53 @@
+1. What does the program display for missing temperature
+or humidity values in the weather record data? Why?
+
+For missing temperture or humidity, the program shows O degrees F 
+for temperture and 0.0% for humidity. This is because int
+and double cannot be empty, so when no value is given, they automatically become 0. 
+The program thinks 0 is a real value, so it doesn't show 
+"No Data".
+
+2. As written, how does the program handle missing temperature
+or humidity values when calculating the averages? Are they 
+included in the calculations? Why or why not?
+
+The program treats missing temperture or humidity as 0 and includes them in 
+the averages. This happens because int and double cannot be empty, 
+so the program counts 0 as a real value when calculating the averrage, which makes the 
+averages lower than they should be.
+
+
+
+3. What is happening when `Integer.parseInt(tempValue)` and 
+`Double.parseDouble(humidityValue)` are used in `WeatherRecord`? 
+How do  these methods work, and why is it important to check 
+`length() > 0` before calling them?
+
+`Integer.parseInt(tempValue)` converts a string like "75" into the number 
+75 `Double.parseDouble(humidityValue)` converts a String like "60.5" into
+the double 60.5. These methods will crash the program if the string is empty 
+or not a number. That's why we check length() > 0 first to make sure
+there is a value to convert.
+
+
+
+4. Modify task. See Assignment description for instructions.
+
+
+5. How did the printed daily values and averages change when the
+attributes were declared with their wrapper classes (in #4)? Why
+does this happen? Hint: what value does a temperature or humidity
+attribute have in a weather record if the value is missing in the data?
+
+
+
+
+What does this tell us about a benefit of using `Integer` and `Double`
+types in a situation like this?
+
+When the attributes were changeer to Integer and Double, missing temperture or 
+humidity values printed as "No Data" instead of 0, and the averages become
+more accurate because missing values were not included. This happens because primitive
+types automatically use 0 when data is missing, while wrapper classes can store null. 
+Using Integers and Double is benefical because they allow a program to 
+correctly handle missing data instead of treating it

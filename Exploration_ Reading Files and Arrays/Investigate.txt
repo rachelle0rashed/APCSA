@@ -1,0 +1,43 @@
+1. What does Line 9 do? Where does the value of 50 come from?
+
+Line 9 creates an array that can store up to 50 student names. 
+The value 50 represents the maximum number of names expected from
+the file. 
+
+2. What would need to change if another student was added to 
+the StudentNames.txt file?
+
+If another student is added to StudentNames.txt file, the program 
+would need to increase the size of the 'students array'. 
+
+3. What role does the variable `index` play in the program? 
+Why is this important?
+
+The variable 'index" keep track of the position in array where the next
+student name should be stored. It is important because it ensures that
+each name from the file is stored in a separate spot, preventing data from
+being overwritten. 
+
+
+4. In your own words, describe what happens during each iteration 
+of the while loop on lines 17-22.
+
+During each iteration of the while loop, the program checks if there is 
+another line in the file, reads that line as a student name, stores the name 
+in the next available position of the array, and then increments the index so 
+the next name will be stored in the next spot. This repeats until
+all names from the file have been read. 
+
+
+5. Look at the `mystery` method. What does this algorithm do? 
+
+The 'mystery' method searches through the array and prints
+all students names that contain the given string. It ignores empty 
+slots and print the full matching names. 
+
+
+6. What is the value of loading the student names data into an array? 
+
+Loading the students names into an array allows the program to efficiently 
+access, search, and manipulate the names in the memory without having to read 
+the file multiple times.

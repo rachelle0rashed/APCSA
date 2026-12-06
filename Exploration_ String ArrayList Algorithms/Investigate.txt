@@ -1,0 +1,130 @@
+Mystery Algorithm 1
+-------------------
+1. What do you think will happen if you pass in a 
+different student name or a student name that is not 
+in the list when you call the `mysteryAlgorithm1` method? 
+How do you think this will impact how the algorithm works? 
+Predict the output.
+
+If I pass in a different student name that is in the list,
+the algorithm will remove that student. If I pass in a name that that 
+is not in the list, nothing will change and the list will stay the same. 
+ 
+
+2. Run the program a few times with different parameters. 
+Did the algorithm behave as expected? Why or why not?
+
+Yes the algorithm worked as expected . If removed the stdent when the name 
+was in the list and did nothing when the name was not in the list.
+
+
+3. Look at the `LineOrderAlgorithms` class. In your own words, 
+describe what the if statement is checking for.
+
+The if statement is checking if the current student's name matches 
+the name we want to remove.
+
+
+4. Why is the `.equals` method used here?
+
+'.equals' method is used to check if the names are the same. We use it
+instead of == because == checks if the objects are the same, not the names. 
+
+
+5. What would be a better name for the `mysteryAlgorithm1` method 
+and its parameter `element`?
+
+mysteryAlgorithm1 --> removeStudent - remove student from list
+
+element --> studentName - name of student
+===========================================================
+
+Mystery Algorithm 2
+--------------------
+1. What does line 19 do?
+
+Creates a new empty ArrayList called mysteryList. This new 
+list will be used to store the elements from the original list 
+in a new order. 
+
+2. Look closely at the for loop on line 21. What is the
+starting value of `i`? Which element in the `lineOrder` 
+list has that index? 
+
+The for loop starts with i = list.size() - 1. This is the last element
+in the list. So the loop starts by looking at the student who is at the end 
+of the line. 
+
+
+3. What does this method return?
+
+a new ArrayList that has all the student in reverse order from the original 
+list
+
+4. Look at line 38 of the `LineOrderRunner` class. What do you think 
+would happen if you call the method without saving the result? Change 
+the line to: `LineOrderAlgorithms.mysteryAlgorithm2(lineOrder);` and 
+run the program.
+
+If you call the method without saving the result, the original lineOrder list
+will not change, because the method creates and returns a new list. The 
+program wll still print the original order, not the reversed order. 
+
+
+
+5. After making the change in #4, did the program behave as 
+expected? Why or why not?
+
+Yes it behaved as expected. The list didn't change because the method does not 
+modify the orginal list. It only creates and returns a new one. Since we didn't save 
+the new list, the original list stayed the same. 
+
+
+6. What would be a better name for the `mysteryAlgorithm2` 
+method and the `mysteryList` variable?
+
+A better name for mysteryAlgorithm2 would be reverseList because this method purpose
+it to reverse everything on the list, and a better name for mysteryList would be reversedList because
+that clearly shows the list is reversed. 
+
+
+===========================================================
+
+Mystery Algorithm 3
+--------------------
+1.  Look closely at the for loop. When `i` is 0, what 
+value is added to `mysteryList`? What about when `i` is 2?
+
+i = 0, the first element in the original list is added to mysteryList.
+i = 2, the third element in the original list is added to mysteryList
+
+The loop add all elements except the last one to mysteryList in the same 
+order as the original list. 
+
+2. What is the last element that is added to 
+`mysteryList` in the for loop?
+
+The lasr element added in the loop is the second to last element
+in the original list. The last element is not added in the loop. 
+
+3. Comment out lines 37-38. How do you think this 
+will impact how the algorithm works? Predict the output.
+
+Lines 37-38 take the last element of the original list and add it to the front
+of mysteryList. If we comment them out, the last element will stay at the end instead 
+of moving to the front. The new list will look almost the same as the original
+list but missing the first element at the front. 
+
+4. Run the program. Did the algorithm behave as expected? 
+Based on your exploration, what is the purpose of these two lines?
+
+Yes, it behaved as expected. The two lines move the last element to the front of the 
+list. Without these lines, the last student stays at the end instead of being moved to the front. 
+
+5. What would be a better name for the `mysteryAlgorithm3` method, the `mysteryList` variable , and `element` variable?
+
+mysteryAlgorithm3 --> moveLastToFront - it purpose is to move the last student to the front
+
+mysteryList --> newLineOrder - it stores the new line order
+
+element --> lastStudent - it is the last student in the original list

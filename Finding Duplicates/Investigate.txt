@@ -1,0 +1,31 @@
+1. Describe what the hasDuplicates method is trying
+to determine about the input array.
+
+The 'hasDuplicates' method is trying to determine whether
+the input array contains at least one repeated value. It does this by comparing each
+element in the array to evey element that comes after it. If it finds two
+elements with the same value, the method returns true, indicating that 
+the array has duplicates. If no repeated values are found after checking all
+the possible pairs, the method returns false.
+
+
+2. Explain how the nested for loops finds duplicates. 
+Think about the role of the outer for loop and inner 
+for loop.
+
+The outer for loop goes through each element in the array one at a time
+and treats it as the value being checked. For each elemrnt selected by the outer
+loop, the inner for loop compares that value to all the elements that come
+after it in the array. This prevents comparing an element to itself or repearing 
+comparisons that were already made. If the inner loop finds another element
+with the same value as the one chosen by the outer loop, the method
+recognizes this as a duplicate and returns true.
+
+
+3. What does the method return if it finds a duplicate,
+and what does it return if it does not?
+
+If the method finds a duplicate value in the array, it immediately returns
+true, indicating that at least one duplicate exists. If the method finishes checking 
+all possible pairs of elements and does not find any duplicates, it returns false,
+indicating that there are no duplicate values in the array.

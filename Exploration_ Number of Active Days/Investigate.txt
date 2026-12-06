@@ -1,0 +1,24 @@
+1. What methods does the program use to read the data? 
+Based on the text file, why are these methods used?
+
+The program usess the Scanner methods next() and nextInt() to read the data from the file.
+The next() method reads the date as a string, and nextInt() reads the numbers for lightly
+active, fairly active, and very active minutes. These methods are used because the file has all 
+the values separated by spaces, so each piece of infomation can be read one at a time in the correct 
+order. This makes it easy to process each line without having to 
+spit the line manually. 
+
+2. What do you think will happen if you change line 18 to 
+`String date = input.nextLine();`? Why?
+
+The program will not work correctly because nextLine() reads the entire line as a single
+string, including all the numbers for activity minutes, After that, the call to 
+input.nextInt() will try to read integers from the next line instead
+of the current one, which will most likely cause an error or wrong results. 
+
+3. You technically do not need `lightlyActiveMinutes` to 
+calculate the active minutes for each day. What do you think will 
+happen if you remove this line?
+
+If you remove lightlyActiveMinutes, the program will still work. This is 
+because activeMinutes only use fairlyActive and veryActive, so the results won1t change.

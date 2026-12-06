@@ -1,0 +1,31 @@
+1. While both `for` loops result in the same output, 
+they take a different approach. Which loop structure
+is easier for you to read and understand in this case?
+
+The traditional for loopis easier for me to understand because
+I can see the index and how it moves through the array, which
+helps me understand how each value is being accessed. 
+
+
+
+2. If you were to add more values to the `scores` 
+array, would you need to adjust either of the `for`
+loops to accommodate this change? Why or why not?
+
+No, you would not need to adjust either of the for loops. Both loops
+uses the lenght of the array, so if more values are added to the scores array,
+the loops will automatically include the new values. This works because the loops
+are based on the array's size, not a fixed number of elements. 
+
+
+4. You can only use one of the `for` loop types to
+complete step #3. Which one is it and why? Why
+is this different than the two print methods, which
+are able to both `for` loop types?
+
+You should use the traditional for loop for step #3 because you need to change
+the values in the array. The traditional for loop lets you access and update each 
+element using ins index. This is different from the two printing methods
+because printing only reads the values in the arrays and does not change them. 
+Since no values are being changed, both the traditional and the enhanced for loop 
+can be used for printing.

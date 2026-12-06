@@ -1,0 +1,36 @@
+1. Look at the method printSquatVolumeWorkout(Double percentage)
+in the Lifts class. What happens when we pass a primitive double 
+(e.g., lightPercent) to this method, even though it expects a 
+Double object? Why does this work? What is this process called?
+
+When we pass a primitive double to the method  printSquatVolumeWorkout(Double percentage),
+Java automatically converts the double into a Double object so that it matches the methods's parameter type. 
+This works because of autoboxing, which is when Java wraps a primitive type in its corresponing object type
+automatically.
+
+2. Consider the method setBench(double newMax), which takes a 
+primitive double. Look at the lines:
+
+    Double newMax = newBench + 5;
+    weights.setSquat(newMax);
+
+Even though newMax is a Double object, it is passed into a 
+method that expects a double. Why does Java allow this? What 
+is this process called?
+
+Even though newMax is a Double Objects, java automatically converts it to a primitive
+double when passing it to the setBench method. This works because of unboxing, which 
+is when java extracts the primitive value from its wrapper object automatically. 
+
+
+3. Modify task. See Assignment description for instructions.
+
+4. Modify task. See Assignment description for instructions.
+
+
+5. Does changing the computePlateWeight(int weight) method to 
+accept an Integer instead of an int affect how the method behaves?
+Why or why not?
+
+No it will not affect the method because Java automaticall converts the Integer
+to an int when it does the math. so the calculation still works the same way.

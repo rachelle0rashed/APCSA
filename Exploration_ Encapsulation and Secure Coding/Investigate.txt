@@ -1,0 +1,34 @@
+1. What are the attributes of the `UserAccount` class? 
+Are they private or public? What does this mean?
+
+The attributes of the 'UserAccount' class are name, birthday, email, password, and creditCard.
+They are all private meaning they can't be accessed or changed direclty from outside the class. This 
+provides protection for the data and forces the program to use methods like
+getters and setter to safely access of update the infomation. 
+
+2. What methods does the `UserAccount` class have? 
+Are they private or public? What does this mean?
+
+The 'UserAccount class has 3 methods: the constructor "UserAccount(..)",
+"getEmail()", and "setEmail()". All of these methods are public, which means they can
+be used from outside the class to safely access or update private infomation
+like the email. 
+
+
+3. Why did the program throw an error when you ran it? 
+How is this an example of a program protecting data? 
+
+The program threw an error because it tried to access the email attribute directly with 
+'account.email = 'byte.bandit@blackhat.com';. Since email is private, it can;t be changed
+from the outside the class. This protects the data by making sure we use the 
+'setEmail' method, which safely updates the email.
+
+4. Now that the program is running appropriately, would 
+you describe this program as secure? Why or why not? 
+What other steps might a programmer take to improve data security?
+
+The program is a little secure because it protects private infomation like the email and
+credit card by using private attributes and getter/setter methods. But
+it is not fully secure because things like the password and credit card are still stored as plain text, which could be stolen. 
+Other steps to improve security is add rules for passwords, limit access to sensitive infomation and even more, and 
+encrypt passwords and credit cards numbers so they aren't stored in plain text.
