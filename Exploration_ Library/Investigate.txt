@@ -1,0 +1,31 @@
+1. What line of code changes the book1 attribute 
+checkedOut from false to true?
+
+The line that changes book1's checkOut attribute from fales to
+true is 'beek.setCheackedOut(true)
+
+2. Why can the checkOutBook method in the Library class
+modify the checkedOut attribute of book1, even though the
+variable is declared in a different class (LibraryRunner)
+
+Book1 is an object, and when it is passed to the checkOutBook
+method, the method gets access to the same object. So the libray class can change
+its attributes using the book's public methods. 
+
+3. Look at the sameBooks method in the Book class. 
+How does this method access the title and author attributes 
+of the otherBook object that is passed into the method? Why
+is this allowed?
+
+The method accesses other.Book.title and otherBook.author
+directly because both books are objects of the same class(book)
+A class is allowed to acces the private attributes of any other
+object of that same class.
+
+
+4. How is this different than how the checkOutBook method accesses 
+the checkedOut attribute of book that is passed into the method?
+
+Uts different because CheckOutBook is in a different class, so it cannot access the checkedOut
+variable directly. Instead, it must use the book's public getter and setter
+methods "getCheckedOut" and "setCheckedOut(true) to access and change the value

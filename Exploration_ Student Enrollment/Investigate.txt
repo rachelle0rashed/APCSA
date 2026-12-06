@@ -1,0 +1,63 @@
+1. There are multiple student objects created in 
+the `EnrollmentRunner` class. How do you know which
+object all of the `this`'s refer to in the `Student`
+class?
+
+In Java, 'this' always refers to the specific object that is
+calling the method. When I call 'student1.enroll(), Java runs the
+enroll method inside the 'student1' object, so 'this' means 'student1'.
+When I call 'student2.enroll(), the same method runs inside 'student2, 
+so this means 'student2'. 'this' always points to the object before the 
+dot in the method call.
+
+
+2. The `this` keyword is used in a variety of 
+different places in the `Student` class. For the
+occurrences on the following line numbers, identify
+if the presence of the keyword is required or not
+for the program to run properly. Then provide a 
+brief justification why. 
+
+Lines 8: [Required] 
+Why: The construtor parameter is also name 'name'. Without 'this.name', Java would
+think you are assigning the parameter to itself. 'this.name'
+makes it clear you mean the instance variable.
+
+Line 9: [Optional] 
+Why: There is no construtor parameter named 'enrolled', so Java already 
+knows you mean the instance variable. Writing 'enrolled = false, would work the 
+same. 
+
+Line 15: [Optional] 
+Why: There isn't any naming conflict. There is no local variable called 'enrolled' so
+'enrolled = true', would act the same as 'this.enrolled = true'.
+
+Line 16: [Required] 
+Why: In this line you are passing the current Student object to another method. There is no
+variable that refers to the object inside the method, so you must use 'this'.
+
+Line 21: [Optional] 
+Why: There is no local varable named 'name'. Java already knows you're returning the 
+instance variable, so 'return name;' works the same
+
+Line 26: [Optional] 
+Why: There are no local variables named 'name' or 'enrolled' in the method. Using 'this' is not required, 
+it only makes the code a little clearer.
+
+
+3. The code on line 16 in the `Student` class has
+three parts: `es`, `processEnrollment`, and `this`.
+Describe what each refers to.
+
+'es' = The EnrollmentSystem object we are sending the student to.
+'processEnrollment' = The EnrollmentSystem's method that handles adding a student.
+'this' = Refers to the current Student object calling the 'enroll method. 
+It represents 'this student'
+
+
+5. What is the output when you call your new 
+`printThis` method (printing the `this` keyword)? Why?
+
+'this' means the current Student object (student1). When we print this,
+Java automatically uses the 'toString()' method of that object. It prints
+"Student: Alice | Enrolled: true" it shows that this represents the object that is calling the method.

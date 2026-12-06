@@ -1,0 +1,65 @@
+1. Why is the `processCustomer` method able to 
+access the `storeName` variable?
+
+The processCustomer method can access the storeName variable because
+they are both part of the same class. 'storeName is an instance variable (global) of the 
+'GroceryStore' class, and any instance method in that class is allowed to use the class's 
+instance variables.
+
+
+2. What would happen if you added this line of code to the 
+`checkoutLane1` method: 
+`System.out.println("Checking out groceries for " + customerName);`? 
+Why is this the result? 
+
+The code would cause an error because 'customerName is a local variable 
+in the 'processCustomer method. The checkoutLane1 method does not have
+access to it, so Java cannot find the variable. 
+
+
+3. What would happen if you added this line of code to the 
+`checkoutLane1 method: 
+`System.out.println("Lane 1 of " + totalCashRegisters);`? 
+Why is this the result?
+
+It will print "Lane 1 of 5" because 'totalCashRegisters' is an instance variable. 
+Instance variable and accessible to all methods in the class, so 'checkoutLane1' can 
+use it without any error.
+
+
+4. Why do the `cashRegister` variables in the `checkoutLane1` 
+and `checkoutLane2` methods not interfere with each other?
+
+The 'cashRegister' variables in 'checkoutLane1' and 'checkoutLane'
+don't interfere with each other because they are local variables. 
+Each method has its own copy, their scopes are separate, so the names 
+don't conflict.
+
+
+5. What would happen if you added this line of code to
+the `displayStockLevels` method *before* the loop: 
+`System.out.println("Current aisle: "+ aisle);`? 
+Why is this the result?
+
+
+6. Look closely at the `updateStoreName` method in the 
+`GroceryStore` class. Explain why this method is not working 
+as intended.
+
+The method doesn't work because the parameter name is the same as the instance
+variable name. The code ends up assigning the variable to itself instead of updating 
+the store's real name. To fix it, you need to use 'this.storeName to refer to the instance 
+variable. 
+
+
+7-8. Modify tasks. See Assignment description for instructions.
+
+
+9. Look at your updated `displayStockLevels` method. 
+What are the local variables in this method? What is the
+scope for each variable?
+
+In the 'displayStockLevels' method, the local variables are 'aisle' and 'shelf'.
+'aisle' is local to the outer loop and exits while the outer loop runs. 
+'shelf' is local to the inner loop and exits while the inner loop runs. 
+Both are local because they are declared inside the method and cannot be accessed outside their loops.

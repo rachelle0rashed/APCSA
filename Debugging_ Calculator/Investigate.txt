@@ -1,0 +1,24 @@
+1. Summarize the types of bugs you encountered 
+while debugging this program.
+
+    1. Variable Shadowing - some methods created new local variables
+        with the same names as the instance variables, so the real values
+        never changed.
+    2. Inncorrect Use of Variables in the Calculations - some methods 
+       declared local variables with the same names as the instance variables
+       (total and value). Which caused incorrect results.
+    3. The setter didn't work - setValue assigned the parameter to itself inself of
+        updating the instance variable 
+    4. A Syntax error - The 'formula()' method attempted to declare a local 
+       varable with a access modifier(public), which is not allowed in java.
+    5. Values weren't updating correctly - the calculator's values weren't changing 
+       correctly because some variables were mixed up or not assigned properly. As a result, 
+       the program gave wrong answers when the methods ran. 
+
+2. What are 2 key takeaways related to variable scope 
+that you should keep in mind when writing a program?
+
+  1. Avoid using the same name for different variables - if a local variable has the same name as an 
+     instance variable, it can hide the instance variables and stop your program from working correctly
+  2. Know where your variable is - Local variables only exist inside the method where they are declared,
+     but instance variables belong to the object and can be used by all its methods.

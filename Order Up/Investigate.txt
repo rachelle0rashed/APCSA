@@ -1,0 +1,26 @@
+1. Which of the required variables were immediately
+accessible in the `printOrderDetails` method? 
+
+Variables that were immediately accessible in the `printOrderDetails` method
+
+  a. orderNumber 
+  b. customerName
+  c. quantity
+
+They are instance variables of the 'Order' class, so all methods
+in the class, including printOrderDetails, can use them directly without any
+extra steps. 
+
+
+2. Which of the required variables were NOT accessible
+in the `printOrderDetails` method? Why not? What did 
+you need to do to access and print their values?
+
+Variables that were NOT accessible in the `printOrderDetails` method
+  a. totalCost
+  b. taxAmount
+  c. finalAmount
+
+They are local to other methods and only exist inside those methods. To
+use them, we called the methods that calculated them and stored their returned
+values in local variables inside printOrderDetails.

@@ -1,0 +1,26 @@
+1-5. See Assignment description for instructions.
+
+6. What problems might occur if the instance 
+variables were declared as public instead of 
+private? How do the correct variable and method
+modifiers help prevent such issues?
+
+f the instance variables were public, other classes could change the score or letter grade to invalid values, breaking the object. 
+Making them private protects the data and makes sure changes only happen through safe methods.
+
+
+
+7. What is the reason for making the updateLetterGrade
+method private?
+
+updateLetterGrade is private because it's only meant to be used inside the Exam class.
+No other class needs to call it, and making it private prevents incorrect use.
+ 
+
+
+8. How do the privacy modifiers for the methods
+getScore, getLetterGrade, and retakeExam demonstrate
+best encapsulation practices?
+
+The public methods getScore, getLetterGrade, and retakeExam allow safe access and changes while still keeping the variables private. 
+This follows good encapsulation by controlling how data is read and updated.

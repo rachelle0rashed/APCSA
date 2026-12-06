@@ -1,0 +1,30 @@
+1. Fix: private Circle(double myRadius) to public Circle(double myRadius)
+Explanation:  The constructor was private, which meant other classes couldn't make a new Circle object. 
+Making it public lets CircleRunner create circles normally
+
+
+2. Fix: public double radius; to private double radius;
+Explanation: he radius variable should not be changed directly from outside the class. 
+Making it private protects it.
+
+
+3. Fix:  Created a public setter setRadius(double myRadius) and removed direct access to radius
+Explanation:  CircleRunner was changing the radius by accessing the variable. 
+Using a setter is safer and is the proper way to update private variables
+
+
+4. Fix:  Changed setter parameter type from int to double.
+Explanation: The radius is a double, so the setter should also take a double.
+
+
+5. Fix: private double getDiameter() to public double getDiameter()
+Explanation: The CircleRunner class needs to call this method, so it must be public to be accessible
+
+
+6. Fix: private double getPerimeter() to public double getPerimeter()
+Explanation: Just like getDiameter(), this method is used outside the class and needs to be public.
+
+
+7. Fix: private String toString() to public String toString()
+Explanation: The toString() method is supposed to override Java's default one,
+and overridden methods must be public so the program can use them correctly

@@ -1,0 +1,38 @@
+1. What factors contribute to the current
+printed output for myStar? Explain what is
+happening with the constructor and attribute
+values.
+
+The current printed output for MyStar happens because the Star class
+does not define any constructor. Since there is no constructor is written,
+Java automatically provides a defult no-argument constructor that does not 
+assign values to the attributes. As a result, the instance variables keep
+their Java default values: name(a String becomes null), and luminosity(a double becomes 0.0). 
+When the toStrng method is called, it prints these defult values. 
+
+
+
+2. What happens if you replace the current star creation
+code on line 6 in the `SpaceRunner` class with the following:
+`Star myStar = new Star("Betelgeuse", 70000);`. Why does 
+this happen?
+
+Replacing the line with new Star("Betelgeuse", 70000) causes a compilation error.
+This happens because the Star class does not define any constructors that take parameters.
+
+
+3. How could relying solely on the default Java
+constructor limit your ability to control the data
+in the Star class? How could adding a constructor
+change that?
+
+If you only use Java's default constructor, every Star starts with the same empty values (null and 0.0). 
+You can't control what data the object has when it is created. However, if you add your own constructor,
+you can choose the values for the star right away (like its name and luminosity), 
+so the object starts with the information you want.
+
+4. Tf you add your own constructor, you can choose the values for the star right away (like its name and luminosity), so the object starts with the information you want.
+
+Having more than one constructor (overloaded constructors) allows you to create objects in different ways.
+This gives flexibility because you can either give all the details when creating the object or let the constructor 
+fill in some default values if you don't have them.

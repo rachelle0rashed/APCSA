@@ -1,0 +1,45 @@
+1. What do you notice about the original recipe
+object after modifying the ingredient in `myCookbook`'s
+recipe? Has its state changed or stayed the same?
+
+The original Recipe object's state changed because the cookbook 
+stores a refernce to the same object, not a copy.
+
+2. Why does changing the recipe inside of `myCookBook`
+also change the original recipe? What's the connection?
+
+Changing the recipe inside myCookBook also changes the orginal recipe
+because they both refer to the same exact Recipe object in memory.
+
+
+3. Lines 7-8 in `main` create two more cookbook 
+objects using the same original recipe. What do you
+think happens to their recipes when the first 
+cookbook modifies its own? Why? 
+
+The recipes inside the other two cookbooks will also change when the first cookbook
+updates its recipe. This happens because all three cookbooks were created using
+the same original Recipe object, not copies of it.
+
+
+
+4. Modify task. See Assignment description for instructions.
+
+
+5. With the new `Cookbook` constructor in place, 
+predict how the program's output will change and 
+then run the program. What are the differences? 
+Why did they occur?
+
+With the new construtor, only the first cookbook's recipe changes. The 
+original recipe and the other cookbook now gets its own copy of the same recipe, so 
+changing one copy doesn't affect any of the others. 
+
+
+
+
+6. Explain briefly why its the best practice to create
+copies of parameter objects in a constructor, instead
+of assigning the parameters directly to the instance
+variables (like you do with primitive parameters). Use
+this program to justify your argument.

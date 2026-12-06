@@ -1,0 +1,59 @@
+1. In the `PaintCan` class, there is one accessor method. 
+What is it and how do you know it is a accessor method?
+
+The accessor method in the PaintCan class is getPaintAmount. 
+It is an accessor because it only returns information about
+the object and does not change anything inside the object. 
+Accesor methods are used to access private variables, and
+getPaintAmount() let us see the value of paintAmount without changing it.
+
+
+2. In the `PaintCan` class, there is one mutator method. 
+What is it and how do you know it is a mutator method?
+
+The mutator method in the PaintCan class is setPaintAmount(). 
+It is a mutator method because it changes the value of the private
+instance variable paintAmount. The mutator methods modify the state
+of an object, and setPaintAmount(). I know its a mutator because it
+updates the object's data instead of just returning it
+
+3. In the `PaintCan` class, look at the `canPaint` method. 
+What can you tell about the method just by looking at the method signature?
+
+   a) Its a public method because it starts with 'public', it can be called 
+        from outside the PaintCan class. 
+   b) It returns a boolean, the word 'boolean' tells me the methods will return
+        true or false (it a return type), not number or a string. 
+   c) Its takes one parameter, in the parentheses, I see double requiredAmount, 
+        so the method needs one double value when it is called.
+   d) It doesn't change the object it either returns a true of false statement. 
+
+
+4. In the `PaintCan` class, look at the `usePaint` method. 
+What can you tell about the method just by looking at the method signature? 
+   a) Its a public method because it starts with 'public', it can be called 
+        from outside the PaintCan class. 
+   b) It returns nothing, the key 'void' tells me the method does not return a value. 
+   c) Its takes one parameter, the method taks a single arguument, double amount. 
+   d) It changes the object because it doesn't return anything and takes in a number called 
+       amount, the signature suggests it is a mutator method. (updates paintAmount)
+
+5. Look at the `PaintRunner` class. On line 13, explain what happens 
+step by step when the condition `can.canPaint(amountNeeded)` is executed.
+   a) Java looks at the object named 'can'
+   b) Java sees that you are calling the method canPaint(amountNeeded) on that object. 
+   c) Java finds the method 'public boolean canPaint(double requiredAmount)'
+   d) It puts the value of amountNeeded (3.5) into the method
+   e) Inside the method, Java checks if the paint amount in the can (5.0) is greater than or equal to 3.5
+   f) That comparison is true, so the method returns true to the if statment
+
+
+6. Look at the `PaintRunner` class. On line 15, explain what happens 
+step by step when the `usePaint` method is called.
+   a) Java looks at the object named 'can'
+   b) Java sees that you are calling the method usePaint(amountNeeded) on that object. 
+   c) It looks inside the PaintCan clas for the method called 'usePaint'
+   d) It passes the value of amountNeeded(3.5) into the method as the parameter 'amount'.
+   e) Inside the method, Java subsracts 3.5 from the current paint amount(which was 5.0)
+   f) The paint amount in the object is updated to 1.5.
+   g) the method finishes (it doesn't return anything snce its a void)

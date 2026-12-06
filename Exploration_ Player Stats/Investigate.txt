@@ -1,0 +1,34 @@
+1. Why is `totalPlayers` a class variable instead of an instance variable? 
+
+'totalPlayers is a class variable because it keeps track of the total number of Players 
+object created. All players share this number, if it wil an instance variable, every
+Player would have its own copy and the count wouldn't be correct.
+
+2. Which methods are class methods? Why does it make sense for these methods 
+to be class methods instead of instance methods?
+
+The class methods are findTopPlayer and getTotalPlayers because
+they are both marked as static. This means they belong to the whole class, 
+not just one object. This makees sense since FindTopPlayers compares mutilple 
+people and getTotalPlayers returns the total number of Player objects. Both involve
+the whole class, not just one player.
+
+3. What do you think would happen if you changed `levelUp` to a class method? 
+
+If 'levelUp were changed to a class (static) method, it wouldn't work correctly
+because a class method can't change the level of one specific player. Class methods 
+can't change one specific object.
+
+
+4. How does the `findTopPlayer` method determine the highest-ranking player? 
+
+The 'findTopPlayer Method first looks at the players' levels. The player with the 
+highest level is chosen as the top player. If the two or more players have the same 
+highest level, it then looks at the high scores and pick the player with the highest 
+score. This is who it finds the best player based on the first level, and score if there is a tie. 
+
+5. How does the `findTopPlayer` method access the instance variables of `Player` objects?
+
+The 'findTopPlayer method can access the instance variable of Player objects (like 'level' and 'highScore")
+because it receives the Player objects as parameters. Even though the method is static, it can use these 
+objects to read their instance variables using the dot operator, p1.level or p2.highScore.
